@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/adnanhadzic1/web-lab13-countries/actions/workflows/ci.yml/badge.svg)
 
-**Live:** Add the actual Render or Railway URL after deployment.
+**Live:** https://web-lab13-countries.onrender.com
 
 Search countries by name and see their capital, population, region and flag. The PHP backend fetches data from the public REST Countries API. The browser only calls our own JSON endpoint; no API key is required.
 
@@ -28,4 +28,4 @@ On Render, set Auto-Deploy to **After CI Checks Pass**. On Railway, enable **Wai
 
 ## Red run (not deployed)
 
-Add the actual failed GitHub Actions run URL here after verifying that the live commit did not change. Restore the correct test and verify the subsequent green deployment.
+Failed CI run: https://github.com/adnanhadzic1/web-lab13-countries/actions/runs/52772030913 - Render kept commit 5f4469d live.
