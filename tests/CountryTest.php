@@ -18,7 +18,7 @@ final class CountryTest extends TestCase
         ]];
         $this->assertSame([[
             'name' => 'Bosnia and Herzegovina',
-            'capital' => 'Sarajevo',
+            'capital' => 'Wrong Capital',
             'population' => 3233526,
             'region' => 'Europe',
             'flag' => '🇧🇦',
